@@ -1,0 +1,7 @@
+build/
+build-debug/
+data/
+.venv/
+*.mvec
+/bonjour.cpp
+/bonjour
